@@ -30,6 +30,7 @@ dkbot adds multiplayer bots to Daikatana 1.3 by loading our own game module into
 | `aas/` | Navigation data for the 21 stock multiplayer maps |
 | `botdata/` | Library configs, extracted and generated here (gitignored) |
 | `tools/` | `fetch-dk.sh` (release + dbgsyms into `vendor/`), `run-dkded.sh` (dedicated server with the shim), `gen-botcfg.py`, `extract-botdata.py`, `gen-aas.sh`, `dkpak.py`, `dkbsp.py`, `bench.py` (A/B measurement), `dump-boundary.py`, `check-pdb.py`, `gmalloc.c` (guard-page malloc) |
+| `windows/` | `make-aas.bat` and `make_aas.py`: navigation data for any map on Windows, installed beside `daikatana.exe` |
 | `tests/` | Host-native self-test of the shim's slot-0 logic |
 | `.github/` | `workflows/release.yml` (a `v*` tag builds and publishes both packages; the notes come from the annotated tag) and `package.sh`, which builds them |
 | `vendor/` | Upstream binaries and debug symbols (gitignored) |

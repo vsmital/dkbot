@@ -6,7 +6,7 @@ dkbot's own code is MIT. The Gladiator Bot it builds on is free for non-commerci
 
 | Path | Terms |
 |---|---|
-| `shim/`, `launcher/`, `dkbot/`, `tools/`, `include/`, `tests/`, `docs/`, the build system | **MIT** ([LICENSE](LICENSE)). Written for this project, the reverse-engineered ABI headers included. |
+| `shim/`, `launcher/`, `dkbot/`, `tools/`, `windows/`, `include/`, `tests/`, `docs/`, the build system | **MIT** ([LICENSE](LICENSE)). Written for this project, the reverse-engineered ABI headers included. |
 | `botlib_patch/` | **Derived work**: modified copies of `gladiator-bot-restored/botlib/*.c`, under that project's terms (below). `dk_maps.c` is written for this project and is MIT. |
 | `aas/` | **Derived from the game's maps**: one navigation file per multiplayer map, compiled from the retail BSPs. It describes only the space a player can move through and holds no art, textures, lightmaps, entities or text; it cannot reproduce a map and is useless without the game. |
 | `gladiator-bot-restored/` | **A git submodule**: this repository records only which commit to fetch. |
